@@ -1,0 +1,118 @@
+* {
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #fdecef, #f8f9ff);
+}
+
+.app {
+  max-width: 420px;
+  margin: auto;
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.screen {
+  display: none;
+  animation: fade 0.4s ease;
+}
+
+.screen.active {
+  display: block;
+}
+
+h1 {
+  font-size: 28px;
+}
+
+.subtitle {
+  color: #777;
+  margin-bottom: 24px;
+}
+
+.skin-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.skin-card {
+  padding: 22px;
+  border-radius: 20px;
+  font-size: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.skin-card span {
+  font-weight: 600;
+}
+
+.dry { background: linear-gradient(135deg, #fbe7e9, #fdeff2); }
+.oily { background: linear-gradient(135deg, #e8f6ef, #f2fbf7); }
+.combo { background: linear-gradient(135deg, #fdf2e9, #fff7ee); }
+
+.back {
+  border: none;
+  background: none;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.soft {
+  color: #666;
+}
+
+ul {
+  padding-left: 18px;
+}
+
+ul li {
+  margin-bottom: 8px;
+}
+
+.affirmation {
+  margin: 20px 0;
+  color: #b06b88;
+  font-style: italic;
+}
+
+.cta {
+  width: 100%;
+  padding: 14px;
+  border-radius: 24px;
+  border: none;
+  background: #f4a6c1;
+  color: white;
+  font-size: 16px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.product-card {
+  background: white;
+  padding: 14px;
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.product-card .img {
+  height: 80px;
+  background: linear-gradient(135deg, #f3f3f3, #eaeaea);
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+@keyframes fade {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

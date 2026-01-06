@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Skincare by Yashika</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- HOME -->
+  <section id="home" class="screen active">
+    <h1>Hi, Yashika ✨</h1>
+    <p class="subtitle">Choose your skin type</p>
+
+    <div class="skin-grid">
+      <div class="skin-card dry" onclick="openSkin('dry')">
+        🌸 <span>Dry Skin</span>
+      </div>
+      <div class="skin-card oily" onclick="openSkin('oily')">
+        🌿 <span>Oily Skin</span>
+      </div>
+      <div class="skin-card combo" onclick="openSkin('combo')">
+        🌼 <span>Combination</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKIN DETAILS -->
+  <section id="details" class="screen">
+    <button class="back" onclick="goHome()">←</button>
+    <h2 id="title"></h2>
+    <p id="desc" class="soft"></p>
+
+    <ul id="tips"></ul>
+
+    <p id="affirmation" class="affirmation"></p>
+
+    <button class="cta" onclick="openProducts()">View Products</button>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="screen">
+    <button class="back" onclick="goBack()">←</button>
+    <h2>Picked for Yashika 🧴</h2>
+
+    <div class="product-grid">
+      <div class="product-card">
+        <div class="img"></div>
+        <h4>Gentle Cleanser</h4>
+        <p>Hydrating & non-stripping</p>
+      </div>
+
+      <div class="product-card">
+        <div class="img"></div>
+        <h4>Daily Moisturizer</h4>
+        <p>Ceramides + HA</p>
+      </div>
+
+      <div class="product-card">
+        <div class="img"></div>
+        <h4>Active Serum</h4>
+        <p>Niacinamide / HA</p>
+      </div>
+
+      <div class="product-card">
+        <div class="img"></div>
+        <h4>Sunscreen SPF 50</h4>
+        <p>Lightweight & soothing</p>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
